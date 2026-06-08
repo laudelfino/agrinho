@@ -1,0 +1,131 @@
+body {
+    background-color: #f0f5f1;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1b4332;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin: 10px 0 0 0;
+    font-size: 1.1rem;
+    color: #b7e4c7;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.bloco {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #1b4332;
+    margin-top: 0;
+    border-bottom: 2px solid #d8f3dc;
+    padding-bottom: 8px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.botoes-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    flex: 1;
+    background-color: #e9ecef;
+    color: #495057;
+    border: 2px solid #ced4da;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #d8f3dc;
+    border-color: #74c69d;
+}
+
+.btn.active {
+    background-color: #2d6a4f;
+    color: #ffffff;
+    border-color: #1b4332;
+}
+
+.caixa-texto {
+    background-color: #f8f9fa;
+    border-left: 5px solid #2d6a4f;
+    padding: 20px;
+    border-radius: 4px;
+    font-size: 1.1rem;
+}
+
+/* Estilo para as Imagens Dinâmicas */
+.img-painel {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Estilo da Tabela de Dados (Opção B) */
+.tabela-dados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 1rem;
+}
+
+.tabela-dados th, .tabela-dados td {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabela-dados th {
+    background-color: #2d6a4f;
+    color: white;
+}
+
+.tabela-dados tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
